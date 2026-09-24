@@ -1,5 +1,9 @@
 # Eniac Button A/B Test
 
+> 👥 **Team project** ([Tim Maximilian Ernst](https://github.com/Tim-M-Ernst), Giovanni Marco Petraroli and [Mehrnoosh Mohebi Damabi](https://github.com/Mehrnoosh-Mohebi-Damabi)), WBS Coding School – Data Analytics & AI.
+> **My contribution:** analysis & presentation as part of the team.
+> Original repository: [Mehrnoosh-Mohebi-Damabi/Eniac-Button-A-B-Test](https://github.com/Mehrnoosh-Mohebi-Damabi/Eniac-Button-A-B-Test)
+
 ## Project Overview
 
 This project analyzes an A/B test conducted for Eniac’s homepage. The experiment compared four versions of the main call-to-action button to determine which design generated the strongest user engagement.
